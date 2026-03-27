@@ -1,0 +1,127 @@
+/* Główne ustawienia strony */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #fffafb;
+    /* Bardzo jasny różowy */
+    color: #333;
+}
+
+/* Menu nawigacyjne */
+nav {
+    background-color: #f7cfd8;
+    padding: 15px;
+    text-align: center;
+    border-bottom: 2px solid #edb1be;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    /* Dzięki temu menu będzie zawsze "nad" obrazkami */
+}
+
+nav a {
+    text-decoration: none;
+    color: #5d4046;
+    font-weight: bold;
+    margin: 0 10px;
+    font-size: 0.9em;
+}
+
+nav a:hover {
+    color: #ffffff;
+}
+
+/* Kontener na treść */
+.container {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Nagłówki */
+h1 {
+    color: #d68a9a;
+    text-align: center;
+}
+
+h2 {
+    color: #b56b7a;
+    border-left: 5px solid #f7cfd8;
+    padding-left: 10px;
+}
+
+h3 {
+    color: #8a5a64;
+}
+
+/* Obrazy */
+img {
+    max-width: 100%;
+    max-height: 400px;
+    /* To sprawi, że zdjęcia nie będą wyższe niż 400 pikseli */
+    width: auto;
+    /* Zachowa proporcje zdjęcia, żeby nie było rozciągnięte */
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+    object-fit: cover;
+    /* Jeśli zdjęcie jest szerokie, ładnie je przytnie do obszaru */
+}
+
+/* Stylizacja nowoczesnej tabeli */
+table {
+    width: 100%;
+    border-collapse: separate;
+    /* Pozwala na zaokrąglenie rogów */
+    border-spacing: 0;
+    margin: 30px 0;
+    border-radius: 15px;
+    overflow: hidden;
+    /* Odcina ostre rogi tabeli */
+    box-shadow: 0 5px 15px rgba(247, 207, 216, 0.4);
+    /* Delikatny różowy cień */
+}
+
+th {
+    background-color: #f7cfd8;
+    color: #5d4046;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 15px;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #fdf0f3;
+    background-color: #fff;
+}
+
+/* Efekt zebra - co drugi wiersz ma delikatne tło */
+tr:nth-child(even) td {
+    background-color: #fffafb;
+}
+
+/* Podświetlenie wiersza po najechaniu myszką */
+tr:hover td {
+    background-color: #fff0f3;
+    transition: 0.3s;
+}
+
+/* Usunięcie linii z ostatniego wiersza */
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* Stopka */
+footer {
+    text-align: center;
+    font-size: 0.8em;
+    padding: 20px;
+    color: #999;
+}

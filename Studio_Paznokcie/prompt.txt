@@ -1,0 +1,27 @@
+Jestem uczennicą pierwszej klasy technikum na kierunku programista (profil związany ze sztuczną inteligencją). Na lekcjach „Podstawy Sztucznej Inteligencji” otrzymaliśmy zadanie projektowe.
+Projekt polega na stworzeniu funkcjonalnej strony internetowej przy wsparciu narzędzi AI.
+Wymagania nauczyciela:
+- Strona musi składać się z 10 powiązanych ze sobą podstron HTML
+
+- Każda strona musi zawierać proste menu tekstowe (linki <a>) umożliwiające przechodzenie między wszystkimi podstronami
+
+- Przynajmniej na jednej podstronie musi znajdować się tabela
+
+- Strona musi zawierać minimum 5 grafik wygenerowanych przez AI
+
+- Należy użyć nagłówków (H1-H3), list, pogrubień, akapitów
+
+- Strona musi posiadać prosty arkusz stylów CSS (osobny plik style.css)
+
+- Wszystkie pliki muszą działać lokalnie (bez internetu)
+Pracuję na komputerze Mac w programie Visual Studio Code. Projekt będzie uruchamiany lokalnie poprzez otwarcie pliku index.html w przeglądarce. Nie używam żadnych frameworków (tylko czysty HTML i CSS).
+Temat strony: Studio Manicure (nowoczesne, kobiece, estetyczne studio stylizacji paznokci).
+Chcę, aby projekt był prosty technicznie (żebym mogła zrozumieć kod), ale jednocześnie estetyczny i kreatywny wizualnie.
+Proszę o:
+
+Zaprojektowanie mapy strony (10 podstron) wraz z nazwami plików .html i krótkim opisem zawartości każdej z nich.
+Zaplanowanie struktury menu (jakie podstrony mają być połączone).
+Propozycję, na której podstronie powinna znaleźć się tabela (np. cennik usług).
+Propozycję 5 spójnych grafik, które mogę wygenerować w generatorze obrazów AI (z dokładnym opisem stylu każdej grafiki).
+Krótkie uzasadnienie stylistyki strony (kolory, klimat, czcionki).
+Na razie nie generuj kodu HTML ani CSS. Najpierw chcę zatwierdzić strukturę projektu.
